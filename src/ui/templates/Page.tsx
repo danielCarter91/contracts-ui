@@ -23,7 +23,6 @@ export function Page({ header, help, children }: PageProps): React.ReactElement<
               </div>
             </div>
           </main>
-          {/* <aside className="lg:col-span-4 md:pt-0 px-4 lg:pt-4">Aside</aside> */}
         </div>
       </div>
     </>
